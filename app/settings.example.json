@@ -1,0 +1,9 @@
+{
+  "Company": "Магазин спортивных наколенников",
+  "Connections": {
+    "login": "Server=127.0.0.1;Database=pp11_v30;User ID=pp11_v30_login;Password=ЗАМЕНИТЕ_ЛОКАЛЬНО;Connection Timeout=5",
+    "client": "Server=127.0.0.1;Database=pp11_v30;User ID=pp11_v30_client;Password=ЗАМЕНИТЕ_ЛОКАЛЬНО;Connection Timeout=5",
+    "manager": "Server=127.0.0.1;Database=pp11_v30;User ID=pp11_v30_manager;Password=ЗАМЕНИТЕ_ЛОКАЛЬНО;Connection Timeout=5",
+    "admin": "Server=127.0.0.1;Database=pp11_v30;User ID=pp11_v30_admin;Password=ЗАМЕНИТЕ_ЛОКАЛЬНО;Connection Timeout=5"
+  }
+}
